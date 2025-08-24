@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Page</title>
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+  <link rel="stylesheet" href="rajjo.css">
+</head>
+<body>
+  <div class="login">
+    <h2 id="log">Create Account</h2>
+    <form>
+      <label>Username</label><br>
+      <i class="fa-solid fa-circle-user"></i><input type="text" id="username" placeholder="Username"><br><br>
+      <label>Email</label><br>
+      <i class="fa-solid fa-envelope"></i><input type="text" id="Email" placeholder="Email"><br><br>
+      <label > Create Password</label><br>
+      <i class="fa-solid fa-lock"></i><input type="password" id="password" placeholder="Create Password"><br><br>
+      <label > Confirm Password</label><br>
+       <input type="password" id="password" placeholder="Confirm Password"><br><br>
+      <input type="submit" id="Login" value="Login">
+      <p class="dont">Already have an account? <a href="signuppage.html">Sign up</a></p>
+      <div class="social-login">
+  <h3>Or</h3>
+  <button id="google-btn" onclick="googleLogin()">
+    <i class="fab fa-google"></i> Google</button>
+  <button id="github-btn" onclick="githubLogin()">
+    <i class="fab fa-github"></i> GitHub
+  </button>
+</div>
+    </form>
+  </div>
+</body>
+</html>
